@@ -1,0 +1,12 @@
+# Bangla Voice Typer - Installation Instructions 
+ 
+## Installation Steps 
+ 
+1. Extract all files to a folder on your computer 
+2. Run Check_Requirements.bat to verify system compatibility 
+3. Run Run_BanglaVoiceTyper.bat to start the application 
+4. Or double-click BanglaVoiceTyper.exe directly 
+ 
+## No Python Required! 
+This is a standalone executable that includes everything needed. 
+No additional software installation is required. 
